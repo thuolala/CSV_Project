@@ -1,0 +1,5 @@
+categoryID,categoryName,type,allocatedAmount
+CA0001,Salary,INCOME,1000000
+CA0002,Artworks,INCOME,5000000
+CA0003,Food,EXPENSE,5000000
+CA0004,Traveling,EXPENSE,4000000
